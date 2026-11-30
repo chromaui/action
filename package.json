@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "18.15.3",
+  "version": "18.15.4",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -96,7 +96,7 @@
     "@eslint-community/eslint-plugin-eslint-comments": "^4.3.0",
     "@eslint/js": "^9.39.4",
     "@expo/config-plugins": "55.0.8",
-    "@expo/config-types": "55.0.5",
+    "@expo/config-types": "58.0.3",
     "@sentry/cli": "^3.8.2",
     "@sentry/node": "^8.30.0",
     "@snyk/dep-graph": "^2.9.0",

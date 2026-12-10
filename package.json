@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "18.18.1",
+  "version": "18.19.0",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -123,6 +123,7 @@
     "auto": "^11.0.5",
     "chalk": "^4.1.2",
     "clean-package": "^2.2.0",
+    "commander": "^14.0.3",
     "cpy": "^8.1.2",
     "cross-env": "^10.1.0",
     "cross-spawn": "^7.0.2",
@@ -151,7 +152,6 @@
     "knip": "^6.43.0",
     "listr": "0.14.3",
     "listr-update-renderer": "^0.5.0",
-    "meow": "^14.1.0",
     "mime-types": "^3.0.2",
     "mock-fs": "^5.1.2",
     "no-proxy": "^1.0.3",

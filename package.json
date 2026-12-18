@@ -1,6 +1,6 @@
 {
   "name": "chromatic",
-  "version": "19.0.1",
+  "version": "19.0.2",
   "description": "Automate visual testing across browsers. Gather UI feedback. Versioned documentation.",
   "keywords": [
     "storybook-addon",
@@ -130,7 +130,7 @@
     "debug": "^4.3.2",
     "dotenv": "^18.0.10",
     "env-ci": "^11.1.0",
-    "eslint": "^9.39.4",
+    "eslint": "^10.16.0",
     "eslint-plugin-jsdoc": "^65.7.2",
     "eslint-plugin-prettier": "^5.5.5",
     "eslint-plugin-security": "^4.2.1",
@@ -151,7 +151,6 @@
     "junit-report-builder": "3.1.0",
     "knip": "^6.43.0",
     "listr": "0.14.3",
-    "listr-update-renderer": "^0.5.0",
     "mime-types": "^3.0.2",
     "mock-fs": "^5.1.2",
     "no-proxy": "^1.0.3",
